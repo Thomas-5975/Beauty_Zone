@@ -33,17 +33,17 @@
           </nav>
           <div class="header-social-media-icons">
             <a href="#">
-              <svg width="32" height="32">
+              <svg class="header-social-media-icon" width="32" height="32">
                 <use href="./images/icons.svg#icon-telephone-receiver"></use>
               </svg>
             </a>
             <a href="#">
-              <svg width="32" height="32">
+              <svg class="header-social-media-icon" width="32" height="32">
                 <use href="./images/icons.svg#icon-facebook"></use>
               </svg>
             </a>
             <a href="#" target="_blank">
-              <svg width="32" height="32">
+              <svg class="header-social-media-icon" width="32" height="32">
                 <use href="./images/icons.svg#icon-instagram"></use>
               </svg>
             </a>
@@ -58,7 +58,7 @@
             <p class="hero-section-overtext">Косметологічна клініка</p>
             <h1 class="hero-section-title">Beauty Zone</h1>
             <div class="hero-section-content">
-              <button class="main-button" type="button">
+              <button class="main-button modal-btn-open" type="button">
                 Замовити дзвінок
               </button>
               <p class="hero-section-description">
@@ -93,13 +93,13 @@
                 src="./images/corelation-before.jpg"
                 alt="кореляція лиця до"
               />
-              <svg width="40" height="40">
+              <svg class="star-medium" width="40" height="40">
                 <use href="./images/icons.svg#icon-star-medium"></use>
               </svg>
-              <svg width="16" height="16">
+              <svg class="star-small" width="16" height="16">
                 <use href="./images/icons.svg#icon-star-small"></use>
               </svg>
-              <svg width="64" height="64">
+              <svg class="star-large" width="64" height="64">
                 <use href="./images/icons.svg#icon-star-large"></use>
               </svg>
               <img
@@ -169,19 +169,31 @@
               <ul class="procedures-list">
                 <li class="procedures-item">
                   <article class="procedures-card">
-                    <!-- <img class="procedures-image" src="./images/face-masks.jpg" alt="лицьова маска" /> -->
+                    <img
+                      class="procedures-card-image"
+                      src="./images/face-masks.jpg"
+                      alt="лицьова маска"
+                    />
                     <h3 class="service-text">Маски для обличчя</h3>
                   </article>
                 </li>
                 <li class="procedures-item">
                   <article class="procedures-card">
-                    <!-- <img src="./images/face-injections.jpg" alt="ін'єкція лиця" /> -->
+                    <img
+                      class="procedures-card-image"
+                      src="./images/face-injections.jpg"
+                      alt="ін'єкція лиця"
+                    />
                     <h3 class="service-text">Ін'єкції для обличчя</h3>
                   </article>
                 </li>
                 <li class="procedures-item">
                   <article class="procedures-card">
-                    <!-- <img src="./images/face-cleaning.jpg" alt="лицьове очищення" /> -->
+                    <img
+                      class="procedures-card-image"
+                      src="./images/face-cleaning.jpg"
+                      alt="лицьове очищення"
+                    />
                     <h3 class="service-text">Очищення обличчя</h3>
                   </article>
                 </li>
@@ -282,19 +294,19 @@
             </ul>
             <div class="footer-address-social">
               <a href="#">
-                <svg width="32" height="32">
+                <svg class="footer-address-social-icon" width="32" height="32">
                   <use
                     href="./images/icons.svg#icon-telephone-receiver-footer"
                   ></use>
                 </svg>
               </a>
               <a href="#">
-                <svg width="32" height="32">
+                <svg class="footer-address-social-icon" width="32" height="32">
                   <use href="./images/icons.svg#icon-facebook-footer"></use>
                 </svg>
               </a>
               <a href="#" target="_blank">
-                <svg width="32" height="32">
+                <svg class="footer-address-social-icon" width="32" height="32">
                   <use href="./images/icons.svg#icon-instagram-footer"></use>
                 </svg>
               </a>
@@ -302,7 +314,10 @@
           </div>
 
           <div class="footer-address-info">
-            <a class="footer-address-links" href="#" target="_blank"
+            <a
+              class="footer-address-links footer-address-policy"
+              href="#"
+              target="_blank"
               >Політика конфіденційності</a
             >
             <p class="footer-address-copyrights">&copy; 2026 Дані захищені</p>
@@ -310,5 +325,69 @@
         </address>
       </div>
     </footer>
+
+    <div class="backdrop">
+      <div class="modal">
+        <button class="modal-btn-close" type="button">close</button>
+        <h2 class="modal-title">Замовити дзвінок</h2>
+        <div class="input-container">
+          <h3 class="input-container-title">
+            Запишіться <span class="accent">безкоштовно</span> та отримайте
+            подарунок
+          </h3>
+          <form class="modal-form" name="modal-form-signation" autocomplete>
+            <div class="modal-form-field">
+              <label class="visually-hidden" for="full-name"
+                >Ваше ім'я та прізвище</label
+              >
+              <input
+                class="modal-form-input"
+                id="full-name"
+                type="text"
+                name="full-name"
+                placeholder="Ваше ім'я та прізвище"
+              />
+            </div>
+
+            <div class="modal-form-field">
+              <label class="visually-hidden" for="telephone-number"
+                >Ваш номер телефону</label
+              >
+              <input
+                class="modal-form-input"
+                type="tel"
+                id="telephone-number"
+                name="telephone-number"
+                placeholder="Ваш номер телефону"
+              />
+            </div>
+
+            <div class="modal-form-field">
+              <label class="visually-hidden" for="email-address"
+                >Ваша електронна пошта</label
+              >
+              <input
+                class="modal-form-input"
+                type="email"
+                id="email-address"
+                name="email-address"
+                placeholder="Ваша електронна пошта"
+              />
+            </div>
+          </form>
+          <button class="contacts-section-button main-button" type="submit">
+            Записатись безкоштовно
+          </button>
+          <p class="modal-terms">
+            Натискаючи на кнопку я погоджуюсь
+            <a class="modal-terms-link" href="/" target="_blank"
+              >з політикою конфіденційності</a
+            >
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <script src="./scripts/modal.js"></script>
   </body>
 </html>
