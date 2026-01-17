@@ -1,0 +1,50 @@
+.procedures-card {
+  position: relative;
+  overflow: hidden;
+  padding: 32px;
+  height: 456px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 32px;
+  border-radius: 4px 120px;
+  border: 1px solid var(--color-primary-darker);
+  transition: transform 0.3s;
+
+  &:hover {
+    transform: scale(1.05);
+  }
+
+  &::before {
+    content: "";
+    inset: 0;
+    position: absolute;
+    background-image: linear-gradient(
+      180.05deg,
+      rgba(1, 28, 68, 0) 48.53%,
+      rgba(1, 28, 68, 0.725825) 84.61%,
+      var(--color-brand-dark) 101.39%
+    );
+    z-index: 1;
+  }
+
+  &__image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+  }
+
+  &__text {
+    color: var(--color-primary-light);
+    max-width: 152px;
+    margin: 0;
+    font-size: 22px;
+    line-height: 1.9;
+    text-align: center;
+    margin: 0 auto;
+    z-index: 1;
+  }
+}

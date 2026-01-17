@@ -1,0 +1,23 @@
+.carousel-button {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  cursor: pointer;
+  background-color: var(--color-primary-light);
+  padding: 0;
+  border-radius: 50%;
+  border: 1px solid var(--color-brand-dark);
+
+  &.next {
+    transform: rotate(180deg);
+  }
+
+  &:hover {
+    background-color: var(--color-brand-default);
+    color: var(--color-primary-light);
+    border: none;
+  }
+}

@@ -1,0 +1,10 @@
+.form-terms {
+  margin-bottom: 0;
+  color: var(--color-primary-darker);
+  font-size: 12px;
+  text-align: center;
+
+  &__link {
+    text-underline-offset: 2px;
+  }
+}

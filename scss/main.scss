@@ -1,0 +1,63 @@
+@import "./utils/fonts";
+
+@import "./base";
+
+@import "./utils/utils";
+
+@import "./utils/texts";
+
+@import "./utils/variables";
+
+@import "./layouts/containers";
+
+@import "./layouts/section";
+
+@import "./layouts/gradient-wrapper";
+
+@import "./components/buttons";
+
+/* header */
+
+@import "./layouts/header";
+
+/* hero-section */
+
+@import "./layouts/hero-section";
+
+/* general-info-section */
+
+@import "./layouts/general-info-section";
+
+@import "./components/stars";
+
+/* advantages section */
+
+@import "./layouts/advantages-section";
+
+@import "./components/advantages-cards";
+
+/* procedures-section */
+
+@import "./layouts/procedures-section";
+
+@import "./components/procedures-cards";
+
+@import "./components/carousel";
+
+/* contacts-section */
+
+@import "./layouts/contacts-section";
+
+@import "./layouts/form-terms";
+
+/* footer */
+
+@import "./layouts/footer";
+
+// modal
+
+@import "./layouts/modal";
+
+// input
+
+@import "./components/input";

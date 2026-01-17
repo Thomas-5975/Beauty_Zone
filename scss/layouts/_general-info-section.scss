@@ -1,0 +1,46 @@
+.general-info-section {
+  &__container {
+    display: flex;
+    gap: 32px;
+  }
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    max-width: 710px;
+    width: 100%;
+  }
+
+  &__title {
+    margin: 0;
+    font-size: 64px;
+  }
+
+  &__text {
+    font-size: 22px;
+    line-height: 1.7;
+  }
+
+  &__media {
+    position: relative;
+    flex-shrink: 0;
+    width: 500px;
+    height: 695px;
+  }
+
+  &__images {
+    position: absolute;
+    object-fit: cover;
+    border-radius: 50%;
+
+    &--first {
+      top: 0;
+      left: 0;
+    }
+    &--last {
+      bottom: 0;
+      right: 0;
+    }
+  }
+}

@@ -1,0 +1,44 @@
+.input-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  max-width: 310px;
+  margin: 0 auto;
+
+  &__title {
+    margin: 0 auto 32px;
+    font-size: 22px;
+    font-weight: 600;
+    text-align: center;
+    max-width: 280px;
+  }
+}
+
+.input {
+  position: relative;
+
+  &__label {
+    position: absolute;
+    top: 16px;
+    left: 42px;
+  }
+
+  &__control {
+    width: 100%;
+    padding: 18px 32px;
+    background-color: transparent;
+    color: var(--color-primary-light);
+    border-radius: 32px;
+    border: 2px solid var(--color-primary-dark);
+    transition: background-color 0.5s;
+
+    &:focus {
+      background-color: var(--color-primary-dark);
+      outline: none;
+    }
+
+    &::placeholder {
+      color: var(--color-primary-light);
+    }
+  }
+}
