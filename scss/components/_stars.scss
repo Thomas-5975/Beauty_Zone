@@ -15,3 +15,12 @@
   left: 120px;
   bottom: 270px;
 }
+
+.star-adaptive {
+  position: absolute;
+  bottom: -50px;
+  right: -20px;
+  @media screen and (min-width: $bp-mobile) {
+    display: none;
+  }
+}

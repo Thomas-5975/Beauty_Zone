@@ -1,0 +1,64 @@
+// add backdrop later
+
+.mobile-menu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 6;
+  padding: 16px;
+  background-color: var(--color-primary-light);
+  transform: translateX(100%);
+  transition: transform 0.5s;
+
+  &.is-open {
+    transform: translateX(230px);
+  }
+
+  &__nav {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    align-items: flex-start; //delete
+  }
+
+  &__links-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 0;
+    margin: 0;
+
+    &:last-child {
+      margin-bottom: 16px;
+    }
+  }
+
+  &__links {
+    color: var(--color-brand-dark);
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s;
+
+    &:hover {
+      color: var(--color-brand-default);
+      font-weight: 700;
+    }
+  }
+
+  &__social-media {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+    &__icon {
+      transition: filter 0.3s;
+
+      &__icon:hover {
+        filter: drop-shadow(0 0 2px rgba(0, 123, 255, 0.8))
+          drop-shadow(0 0 6px rgba(0, 123, 255, 0.4));
+      }
+    }
+  }
+}

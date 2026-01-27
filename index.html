@@ -12,7 +12,7 @@
         <div class="header__container">
           <nav class="header__nav">
             <a href="/">
-              <img src="./images/logo.svg" alt="logo" />
+              <img class="header__logo" src="./images/logo.svg" alt="logo" />
             </a>
             <ul class="header-menu">
               <li>
@@ -54,6 +54,78 @@
               </svg>
             </a>
           </div>
+          <button class="header__burger-menu-btn menu-btn-open" type="button">
+            <svg width="24" height="24">
+              <use href="./images/icons.svg#burger-menu-icon"></use>
+            </svg>
+          </button>
+          <div class="mobile-menu-backdrop"></div>
+          <div class="mobile-menu">
+            <nav class="mobile-menu__nav">
+              <a href="/">
+                <img
+                  class="mobile-menu__logo"
+                  src="./images/logo.svg"
+                  alt="логотип компанії"
+                />
+              </a>
+              <button class="mobile-menu__btn-close menu-btn-close">
+                close
+              </button>
+              <div class="mobile-menu-content"></div>
+              <ul class="mobile-menu__links-menu">
+                <li>
+                  <a class="mobile-menu__links" href="#general-info-section"
+                    >Про нас</a
+                  >
+                </li>
+                <li>
+                  <a class="mobile-menu__links" href="#advantages-section"
+                    >Чому ми</a
+                  >
+                </li>
+                <li>
+                  <a class="mobile-menu__links" href="#procedures-section"
+                    >Наші процедури</a
+                  >
+                </li>
+                <li>
+                  <a class="mobile-menu__links" href="#contacts-section"
+                    >Контакти</a
+                  >
+                </li>
+              </ul>
+            </nav>
+            <div class="mobile-menu__social-media">
+              <a href="#">
+                <svg
+                  class="mobile-menu-social-media__icon"
+                  width="32"
+                  height="34"
+                >
+                  <use href="./images/icons.svg#icon-telephone-receiver"></use>
+                </svg>
+              </a>
+              <a href="#">
+                <svg
+                  class="mobile-menu-social-media__icon"
+                  width="32"
+                  height="34"
+                >
+                  <use href="./images/icons.svg#icon-facebook"></use>
+                </svg>
+              </a>
+              <a href="#" target="_blank">
+                <svg
+                  class="mobile-menu-social-media__icon"
+                  width="32"
+                  height="34"
+                >
+                  <use href="./images/icons.svg#icon-instagram"></use>
+                </svg>
+              </a>
+            </div>
+          </div>
         </div>
       </div>
     </header>
@@ -92,6 +164,10 @@
                 процедури та препарати допоможуть вам підтримувати свою красу та
                 молодість. З нами краса назавжди!
               </p>
+
+              <svg class="star-adaptive" width="40" height="40">
+                <use href="./images/icons.svg#icon-star-large"></use>
+              </svg>
             </div>
             <div class="general-info-section__media">
               <img
@@ -376,11 +452,32 @@
 
           <div class="footer__address-info">
             <a
-              class="footer__address-links footer__address-policy"
+              class="footer__address-links footer__address-policy footer__address-policy--adaptive"
               href="#"
               target="_blank"
               >Політика конфіденційності</a
             >
+            <div
+              class="footer__address-social footer__address-social--adaptive"
+            >
+              <a href="#">
+                <svg class="footer__address-social-icon" width="32" height="32">
+                  <use
+                    href="./images/icons.svg#icon-telephone-receiver-footer"
+                  ></use>
+                </svg>
+              </a>
+              <a href="#">
+                <svg class="footer__address-social-icon" width="32" height="32">
+                  <use href="./images/icons.svg#icon-facebook-footer"></use>
+                </svg>
+              </a>
+              <a href="#" target="_blank">
+                <svg class="footer__address-social-icon" width="32" height="32">
+                  <use href="./images/icons.svg#icon-instagram-footer"></use>
+                </svg>
+              </a>
+            </div>
             <p class="footer__address-copyrights">&copy; 2026 Дані захищені</p>
           </div>
         </address>
@@ -389,7 +486,11 @@
 
     <div class="backdrop is-hidden">
       <div class="modal">
-        <button class="modal-btn-close" type="button">close</button>
+        <button class="modal__button modal-btn-close" type="button">
+          <svg class="modal__close-btn" width="32" height="32">
+            <use href="./images/icons.svg#icon-close"></use>
+          </svg>
+        </button>
         <h2 class="modal__title">Замовити дзвінок</h2>
         <div class="input-container">
           <h3 class="input-container__title">
@@ -458,5 +559,6 @@
     </div>
 
     <script src="./scripts/modal.js"></script>
+    <script src="./scripts/mobile-menu.js"></script>
   </body>
 </html>

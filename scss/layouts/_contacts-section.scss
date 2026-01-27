@@ -1,15 +1,28 @@
 .contacts-section {
-  padding-bottom: 96px;
+  padding: 0;
+  overflow: hidden;
+  @media screen and (min-width: $bp-tablet) {
+    padding-bottom: 96px;
+  }
 
   &__container {
     display: flex;
-    gap: 32px;
+    flex-direction: column-reverse;
+    gap: 24px;
+    @media screen and (min-width: $bp-tablet) {
+      flex-direction: row;
+      gap: 32px;
+    }
   }
 
   &__title {
-    margin: 0 auto 48px;
-    font-size: 64px;
+    margin: 0 auto 24px;
+    font-size: 32px;
     text-align: center;
+    @media screen and (min-width: $bp-tablet) {
+      font-size: 64px;
+      margin: 0 auto 48px;
+    }
   }
   &__form {
     border-radius: 32px;
@@ -19,16 +32,30 @@
   }
 
   &__form-title {
+    font-weight: 600;
+    font-size: 22px;
     color: var(--color-primary-light);
     text-align: center;
-    font-size: 22px;
-    font-weight: 600;
   }
 
   &__map {
     flex-shrink: 0;
-    height: 481px;
-    border-radius: 32px;
+    height: 232px;
     border: none;
+    margin: 0 -24px;
+    width: 100%;
+    height: 100%;
+
+    @media screen and (min-width: $bp-tablet) {
+      height: 360px;
+      width: 430px;
+      margin: auto;
+    }
+
+    @media screen and (min-width: $bp-desktop) {
+      width: 605px;
+      height: 481px;
+      border-radius: 32px;
+    }
   }
 }
